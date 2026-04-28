@@ -13,4 +13,8 @@ ruff
 scikit-learn
 tqdm
 typer
+kagglehub
+ipykernel
+dotenv
+ipywidgets
 -e .
