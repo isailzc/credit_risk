@@ -17,4 +17,5 @@ kagglehub
 ipykernel
 dotenv
 ipywidgets
+pyarrow
 -e .
